@@ -1,0 +1,54 @@
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnpm-debug.log
+
+# Composer / PHP
+vendor/
+composer.phar
+
+# Build / logs / uploads
+/dist/logs/
+dist/logs/
+dist/*.log
+/uploads/
+uploads/
+public/uploads/
+
+# Environment / secrets
+.env
+.env.*.local
+# Local config with DB credentials
+dist/config.php
+config.php
+
+# Logs
+*.log
+
+# PHPUnit
+.phpunit.result.cache
+
+# Misc
+coverage/
+.cache/
+.sass-cache/
+*.local
+
+# Windows executable thumbnails
+ehthumbs.db
+
+# OS generated files
+Icon
